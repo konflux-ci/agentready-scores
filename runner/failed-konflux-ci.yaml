@@ -1,6 +1,6 @@
-# Failed repos from 2026-11-23T06:08:44.784959+00:00
+# Failed repos from 2026-11-30T06:08:54.173792+00:00
 org: konflux-ci
 repos:
-- konflux-test-tasks
-- konflux-clamav
 - clair-in-ci-db
+- konflux-clamav
+- konflux-test-tasks
